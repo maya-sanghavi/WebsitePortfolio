@@ -1,11 +1,9 @@
 const homePage = document.getElementById('homePage');
-const contentPages = document.getElementById('contentPages');
+const interiorPages = document.getElementById('interiorPages');
 const siteNav = document.getElementById('siteNav');
 const projectsPage = document.getElementById('projectsPage');
-const volunteeringPage = document.getElementById('volunteeringPage');
 const resumePage = document.getElementById('resumePage');
-const otherPage = document.getElementById('otherPage');
-const viewProjectsBtn = document.getElementById('viewProjectsBtn');
+const viewProjectsButton = document.getElementById('viewProjectsButton');
 const navButtons = Array.from(document.querySelectorAll('.nav-button'));
 const navIndicator = document.querySelector('.nav-indicator');
 const carouselInstances = Array.from(document.querySelectorAll('.project__carousel'));
@@ -184,17 +182,15 @@ function updateNavIndicator(activeButton) {
 function setPage(page) {
   if (page === 'home') {
     homePage.classList.remove('hidden');
-    contentPages.classList.add('hidden');
+    interiorPages.classList.add('hidden');
     siteNav.classList.add('hidden');
   } else {
     homePage.classList.add('hidden');
-    contentPages.classList.remove('hidden');
+    interiorPages.classList.remove('hidden');
     siteNav.classList.remove('hidden');
   }
 
   projectsPage.classList.toggle('hidden', page !== 'projects');
-  volunteeringPage.classList.toggle('hidden', page !== 'volunteering');
-  otherPage.classList.toggle('hidden', page !== 'other');
   resumePage.classList.toggle('hidden', page !== 'resume');
 
   navButtons.forEach((button) => {
@@ -207,7 +203,7 @@ function setPage(page) {
   window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
 }
 
-viewProjectsBtn.addEventListener('click', () => {
+viewProjectsButton.addEventListener('click', () => {
   setPage('projects');
 });
 

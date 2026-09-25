@@ -9,10 +9,10 @@
 </head>
 <body>
   <div class="top-right-links" aria-label="Contact links">
-    <a class="icon-link" href="https://www.linkedin.com/in/natalia-rabinovich-868710273/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+    <a class="icon-link" href="https://www.linkedin.com/in/maya-sanghavi/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
       <img src="assets/linkedin.svg" alt="LinkedIn icon" />
     </a>
-    <a class="icon-link" href="mailto:alexandra.rabinovich@icloud.com" aria-label="Email">
+    <a class="icon-link" href="mailto:mas1150@scarletmail.rutgers.edu" aria-label="Email">
       <img src="assets/email.svg" alt="Email icon" />
     </a>
   </div>
@@ -21,9 +21,7 @@
     <nav class="nav-buttons">
       <div class="nav-indicator" aria-hidden="true"></div>
       <button class="nav-button" data-page="home" id="navHome">Home</button>
-      <button class="nav-button nav-button--active" data-page="projects" id="navProjects">Work Experience</button>
-      <button class="nav-button" data-page="volunteering" id="navVolunteering">Pre-College Programs</button>
-      <button class="nav-button" data-page="other" id="navOther">Other Experiences</button>
+      <button class="nav-button nav-button--active" data-page="projects" id="navProjects">Projects</button>
       <button class="nav-button" data-page="resume" id="navResume">Resume</button>
     </nav>
   </header>
@@ -33,14 +31,14 @@
         <div class="hero__content">
           <div class="hero__intro">
             <div class="hero__photo-wrap" aria-label="Portrait">
-              <img class="hero__photo" src="assets/sashagrad.PNG" alt="Portrait" />
+              <img class="hero__photo" src="assets/homepic.jpeg" alt="Portrait" />
             </div>
             <div class="hero__hero-copy">
               <div class="hero__copy-text">
-                <p class="hero__text"><span class="hero__lead">Hi! I'm Sasha</span> I'm a high school senior looking to study engineering or business. This website highlights my work, volunteering, and extracurricular experiences.</p>
+                <p class="hero__text"><span class="hero__lead">Hi! I'm Maya</span> I’m a Biomedical Engineering student at Rutgers University with interests in mechanical design, prototyping, assistive technology, and hands-on problem solving. Through projects with Accessible for All and my coursework, I’ve worked on CAD design, Arduino systems, CNC fabrication, 3D printing, and mechanical assemblies. I enjoy building practical solutions, testing ideas, and improving designs through iteration.</p>
               </div>
               <div class="hero__actions">
-                <button class="button button--primary" id="viewProjectsBtn">Learn more →</button>
+                <button class="button button--primary" id="viewProjectsButton">View my projects →</button>
               </div>
             </div>
           </div>
@@ -48,16 +46,22 @@
       </section>
     </main>
 
-    <main class="page page--content hidden" id="contentPages">
-      <section class="content-section" id="projectsPage">
+    <main class="page page--interior hidden" id="interiorPages">
+      <div class="projects-page hidden" id="projectsPage">
+        <section class="page-section project-category" id="projectsSection">
       <div class="section-header">
-        <h2>Work Experience</h2>
+        <h2>Projects</h2>
       </div>
       <article class="project project--left">
         <div class="project__text">
-          <h3>Ski Instructor</h3>
-          <p class="project__date">2023 - present · Shawnee Mountain, Pennsylvania </p>
-          <p>Instructed beginner and intermediate skiers in a group setting, providing guidance on skiing techniques, safety protocols, and equipment usage. Developed strong communication and leadership skills while fostering a positive learning environment for students from ages 4 - 16.</p>          
+          <h3>Mechanical Claw Machine</h3>
+          <p class="project__date">April 2026 </p>
+          <p>Designed a functional claw machine mechanism in SolidWorks, integrating gear systems, linear motion, and motor-driven components. The system simulates real-world motion including horizontal translation, vertical extension, and claw actuation. I gained skills in SolidWorks assemblies & motion study, gear systems/rack and pinion, mechanical constraints, mates, and debugging interference.</p>          
+          <br>
+          <p>Slide 1: Fully assembly</p>
+          <p>Slide 2: Claw close-up</p>
+          <p>Slide 3: Gantry</p>
+          <p>Slide 4: Door & Hinge</p>
         </div>
         <div class="project__image-wrap project__carousel">
           <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
@@ -65,8 +69,10 @@
             <div class="carousel__track"></div>
           </div>
           <div class="carousel__sources" hidden>
-            <span data-src="assets/sashacar.png"></span>
-            <span data-src="assets/sashamac.jpeg"></span>
+            <span data-src="assets/cad1.png"></span>
+            <span data-src="assets/cad2.png"></span>
+            <span data-src="assets/cad3.png"></span>
+            <span data-src="assets/cad4.png"></span>
           </div>
           <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
           <div class="carousel__progress">
@@ -90,16 +96,16 @@
           </div>
         </div>
         <div class="project__text">
-          <h3>Lifeguard</h3>
-          <p class="project__date">Summer 2024 · New Jersey</p>
-          <p>Provided safety supervision and emergency response services at New Jersey swimming pools. Monitored swimmers, enforced safety rules, and performed rescue operations when necessary. Maintained a high level of physical fitness and emergency preparedness to ensure the safety of all pool users.</p>
+          <h3>Sensory High Chair</h3>
+          <p class="project__date">September 2025 - March 2026</p>
+          <p>As part of Accessible for All (A4A), I co-led a team of 20–30 students in designing and fabricating a sensory-adaptive high chair. I helped coordinate subteams responsible for the chair structure, egging system, and removable sensory tray. I also prepared CAD files for CNC fabrication, created CAM toolpaths, and helped transition the project to manual fabrication when CNC access became unavailable. The design went through multiple iterations to improve fit, stability, safety, and accessibility, including a redesigned seat, tray, footrest system, and 3D-printed components.</p>
         </div>
       </article>
       <article class="project project--left">
         <div class="project__text">
-          <h3>Teacher's Assistant</h3>
-          <p class="project__date">Fall 2023 · Alpha Minds Academy, New Jersey</p>
-          <p>Assisted in the instruction and supervision of students aged 4-12 in a classroom setting. Supported teachers in Russian, math, and chess classes - managing classroom activities, preparing materials, and providing individualized attention to students. Gained experience in educational methodologies and student engagement strategies.</p>
+          <h3>Montessori Sound Board</h3>
+          <p class="project__date">March 2026</p>
+          <p>Reverse-engineered and repaired an unfinished Arduino-based interactive sound board by analyzing its existing code, wiring, and circuit architecture. I traced circuit connections, identified incorrect breadboard wiring and Arduino pin assignments, rewired the system, and tested each button to ensure it produced the correct audio output. The project involved both hardware debugging and software troubleshooting to restore reliable functionality.</p>
         </div>
         <div class="project__image-wrap project__carousel">
           <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
@@ -132,155 +138,21 @@
           </div>
         </div>
         <div class="project__text">
-          <h3>Camp Counselor</h3>
-          <p class="project__date">Summer 2023 · Mile Square Theater, New Jersey</p>
-          <p>Supervised and guided children aged 6-12 in a summer camp setting, organizing activities, ensuring safety, and fostering a positive and inclusive environment. Developed leadership, communication, and problem-solving skills while creating memorable experiences for campers.</p>
+          <h3>Ride-On Vehicle</h3>
+          <p class="project__date">January 2024 - June 2025</p>
+          <p>Worked with an eight-person Accessible for All team to modify an electric ride-on vehicle for improved accessibility and support. The team added custom PVC side supports, adjustable cushioned head supports, and a five-point harness to improve positioning, stability, comfort, and safety for the rider.</p>
         </div>
       </article>
     </section>
 
-    <section class="content-section hidden" id="volunteeringPage">
-      <div class="section-header">
-        <h2>Pre-College Programs</h2>
       </div>
-      <article class="project project--left">
-        <div class="project__text">
-          <h3>Stevens University</h3>
-          <p class="project__date">Summer 2026 · New Jersey</p>
-          <p>1-week intensive Lead X Leadership program.</p>
-        </div>
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashahat.jpeg"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-      </article>
 
-      <article class="project project--right">
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashamcgill.jpg"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
+      <section class="page-section hidden" id="resumePage">
+        <div class="resume-image-wrap">
+          <img src="assets/mayaresume.png" alt="Resume screenshot" />
+          <a class="button button--primary resume-download" href="assets/mayaresume.pdf" download="Maya_Sanghavi_Resume.pdf">Download resume</a>
         </div>
-        <div class="project__text">
-          <h3>McGill University</h3>
-          <p class="project__date">Summer 2026 · Canada</p>
-          <p>2-week intensive at McGill Summer Academy where I took the Global Citizenship class.</p>
-        </div>
-      </article>
-
-      <article class="project project--left">
-        <div class="project__text">
-          <h3>Boston University</h3>
-          <p class="project__date">Summer 2025 · Massachusetts</p>
-          <p>2-week Summer Challenge class where I studied beginner Computer Science and Introduction to Law at the university level. I collaborated with peers to create a functional game using Python and reviewed historically significant court cases and present-day legal proceedings. Participated in mock trial and practiced arguing on both plaintiffs and defendants side.</p>
-        </div>
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashachanging.jpeg"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-      </article>
-
-      <article class="project project--right">
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashabraces.PNG"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-        <div class="project__text">
-          <h3>Rutgers University</h3>
-          <p class="project__date">Summer 2025 · New Jersey</p>
-          <p>1-week program at The Academy at Rutgers for Girls in Engineering and Technology (TARGET). Partook in workshops, hands-on activities, labs, and projects with other students. Explored career opportunities surrounding engineering and STEM.</p>
-        </div>
-      </article>
-    </section>
-
-    <section class="content-section hidden" id="resumePage">
-      <div class="resume-image-wrap">
-        <img src="assets/Resume_AR-1.png" alt="Resume screenshot" />
-        <a class="button button--primary resume-download" href="assets/Resume_AR.pdf" download="Alexandra_Rabinovich_Resume.pdf">Download resume</a>
-      </div>
-    </section>
-
-    <section class="content-section hidden" id="otherPage">
-      <div class="section-header">
-        <h2>Other experiences</h2>
-      </div>
-      <article class="project project--left">
-        <div class="project__text">
-          <h3>National NASTAR Ski Competition</h3>
-          <p class="project__date">April, 2024 · Aspen, Colorado</p>
-          <p>Participated in the National NASTAR Ski Competition individually and competed against top ski athletes from across the country. Placed 2nd in my category. The experience enhanced my skiing capabilities and resilience under pressure.</p>
-        </div>
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashaaspen.png"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-      </article>
-      <article class="project project--right">
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashapeace.PNG"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-        <div class="project__text">
-          <h3>Volunteer</h3>
-          <p class="project__date">2025 - 2026 · Symposia Bookstore, New Jersey</p>
-          <p>Volunteered at Symposia Bookstore, assisting with customer service, organizing books, and supporting store operations. Gained experience in retail management, teamwork, and community engagement while contributing to the bookstore's mission of promoting literacy and education.</p>
-        </div>
-      </article>
-      
-    </section>
+      </section>
   </main>
 
   <script src="script.js"></script>
