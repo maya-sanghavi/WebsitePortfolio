@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script> (function(ss,ex){ window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments));}; (function(d,s){ fs=d.getElementsByTagName(s)[0]; function ce(src){ var cs=d.createElement(s); cs.src=src; cs.async=1; fs.parentNode.insertBefore(cs,fs); }; ce('https://sc.lfeeder.com/lftracker_v1_'+ss+(ex?'_'+ex:'')+'.js'); })(document,'script'); })('ywVkO4Xl3kp4Z6Bj'); </script>
+</head>
+<body>
+  <div class="top-right-links" aria-label="Contact links">
+    <a class="icon-link" href="https://www.linkedin.com/in/natalia-rabinovich-868710273/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+      <img src="assets/linkedin.svg" alt="LinkedIn icon" />
+    </a>
+    <a class="icon-link" href="mailto:alexandra.rabinovich@icloud.com" aria-label="Email">
+      <img src="assets/email.svg" alt="Email icon" />
+    </a>
+  </div>
+
+  <header class="site-nav hidden" id="siteNav">
+    <nav class="nav-buttons">
+      <div class="nav-indicator" aria-hidden="true"></div>
+      <button class="nav-button" data-page="home" id="navHome">Home</button>
+      <button class="nav-button nav-button--active" data-page="projects" id="navProjects">Work Experience</button>
+      <button class="nav-button" data-page="volunteering" id="navVolunteering">Pre-College Programs</button>
+      <button class="nav-button" data-page="other" id="navOther">Other Experiences</button>
+      <button class="nav-button" data-page="resume" id="navResume">Resume</button>
+    </nav>
+  </header>
+
+  <main class="page page--home" id="homePage">
+      <section class="hero">
+        <div class="hero__content">
+          <div class="hero__intro">
+            <div class="hero__photo-wrap" aria-label="Portrait">
+              <img class="hero__photo" src="assets/sashagrad.PNG" alt="Portrait" />
+            </div>
+            <div class="hero__hero-copy">
+              <div class="hero__copy-text">
+                <p class="hero__text"><span class="hero__lead">Hi! I'm Sasha</span> I'm a high school senior looking to study engineering or business. This website highlights my work, volunteering, and extracurricular experiences.</p>
+              </div>
+              <div class="hero__actions">
+                <button class="button button--primary" id="viewProjectsBtn">Learn more →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <main class="page page--content hidden" id="contentPages">
+      <section class="content-section" id="projectsPage">
+      <div class="section-header">
+        <h2>Work Experience</h2>
+      </div>
+      <article class="project project--left">
+        <div class="project__text">
+          <h3>Ski Instructor</h3>
+          <p class="project__date">2023 - present · Shawnee Mountain, Pennsylvania </p>
+          <p>Instructed beginner and intermediate skiers in a group setting, providing guidance on skiing techniques, safety protocols, and equipment usage. Developed strong communication and leadership skills while fostering a positive learning environment for students from ages 4 - 16.</p>          
+        </div>
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashacar.png"></span>
+            <span data-src="assets/sashamac.jpeg"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="project project--right">
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashaluckycharms.jpeg"></span>
+            <span data-src="assets/sashaarch.jpeg"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="project__text">
+          <h3>Lifeguard</h3>
+          <p class="project__date">Summer 2024 · New Jersey</p>
+          <p>Provided safety supervision and emergency response services at New Jersey swimming pools. Monitored swimmers, enforced safety rules, and performed rescue operations when necessary. Maintained a high level of physical fitness and emergency preparedness to ensure the safety of all pool users.</p>
+        </div>
+      </article>
+      <article class="project project--left">
+        <div class="project__text">
+          <h3>Teacher's Assistant</h3>
+          <p class="project__date">Fall 2023 · Alpha Minds Academy, New Jersey</p>
+          <p>Assisted in the instruction and supervision of students aged 4-12 in a classroom setting. Supported teachers in Russian, math, and chess classes - managing classroom activities, preparing materials, and providing individualized attention to students. Gained experience in educational methodologies and student engagement strategies.</p>
+        </div>
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashacurb.png"></span>
+            <span data-src="assets/sashacovid.jpeg"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project--right">
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashahawaii.jpg"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="project__text">
+          <h3>Camp Counselor</h3>
+          <p class="project__date">Summer 2023 · Mile Square Theater, New Jersey</p>
+          <p>Supervised and guided children aged 6-12 in a summer camp setting, organizing activities, ensuring safety, and fostering a positive and inclusive environment. Developed leadership, communication, and problem-solving skills while creating memorable experiences for campers.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="content-section hidden" id="volunteeringPage">
+      <div class="section-header">
+        <h2>Pre-College Programs</h2>
+      </div>
+      <article class="project project--left">
+        <div class="project__text">
+          <h3>Stevens University</h3>
+          <p class="project__date">Summer 2026 · New Jersey</p>
+          <p>1-week intensive Lead X Leadership program.</p>
+        </div>
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashahat.jpeg"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project--right">
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashamcgill.jpg"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="project__text">
+          <h3>McGill University</h3>
+          <p class="project__date">Summer 2026 · Canada</p>
+          <p>2-week intensive at McGill Summer Academy where I took the Global Citizenship class.</p>
+        </div>
+      </article>
+
+      <article class="project project--left">
+        <div class="project__text">
+          <h3>Boston University</h3>
+          <p class="project__date">Summer 2025 · Massachusetts</p>
+          <p>2-week Summer Challenge class where I studied beginner Computer Science and Introduction to Law at the university level. I collaborated with peers to create a functional game using Python and reviewed historically significant court cases and present-day legal proceedings. Participated in mock trial and practiced arguing on both plaintiffs and defendants side.</p>
+        </div>
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashachanging.jpeg"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project--right">
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashabraces.PNG"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="project__text">
+          <h3>Rutgers University</h3>
+          <p class="project__date">Summer 2025 · New Jersey</p>
+          <p>1-week program at The Academy at Rutgers for Girls in Engineering and Technology (TARGET). Partook in workshops, hands-on activities, labs, and projects with other students. Explored career opportunities surrounding engineering and STEM.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="content-section hidden" id="resumePage">
+      <div class="resume-image-wrap">
+        <img src="assets/Resume_AR-1.png" alt="Resume screenshot" />
+        <a class="button button--primary resume-download" href="assets/Resume_AR.pdf" download="Alexandra_Rabinovich_Resume.pdf">Download resume</a>
+      </div>
+    </section>
+
+    <section class="content-section hidden" id="otherPage">
+      <div class="section-header">
+        <h2>Other experiences</h2>
+      </div>
+      <article class="project project--left">
+        <div class="project__text">
+          <h3>National NASTAR Ski Competition</h3>
+          <p class="project__date">April, 2024 · Aspen, Colorado</p>
+          <p>Participated in the National NASTAR Ski Competition individually and competed against top ski athletes from across the country. Placed 2nd in my category. The experience enhanced my skiing capabilities and resilience under pressure.</p>
+        </div>
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashaaspen.png"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+      <article class="project project--right">
+        <div class="project__image-wrap project__carousel">
+          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track"></div>
+          </div>
+          <div class="carousel__sources" hidden>
+            <span data-src="assets/sashapeace.PNG"></span>
+          </div>
+          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+          <div class="carousel__progress">
+            <span class="carousel__progress-bar" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="project__text">
+          <h3>Volunteer</h3>
+          <p class="project__date">2025 - 2026 · Symposia Bookstore, New Jersey</p>
+          <p>Volunteered at Symposia Bookstore, assisting with customer service, organizing books, and supporting store operations. Gained experience in retail management, teamwork, and community engagement while contributing to the bookstore's mission of promoting literacy and education.</p>
+        </div>
+      </article>
+      
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
