@@ -6,216 +6,141 @@ const resumePage = document.getElementById('resumePage');
 const viewProjectsButton = document.getElementById('viewProjectsButton');
 const navButtons = Array.from(document.querySelectorAll('.nav-button'));
 const navIndicator = document.querySelector('.nav-indicator');
-const carouselInstances = Array.from(document.querySelectorAll('.project__carousel'));
 
-const carousels = carouselInstances.map((carousel) => {
-  const track = carousel.querySelector('.carousel__track');
-  const progress = carousel.querySelector('.carousel__progress-bar');
-  const prevButton = carousel.querySelector('.carousel__control--left');
-  const nextButton = carousel.querySelector('.carousel__control--right');
-  const sources = Array.from(carousel.querySelectorAll('.carousel__sources [data-src]'))
-    .map((el) => el.dataset.src)
-    .filter(Boolean);
-
-  const images = sources.length
-    ? sources
-    : [
-        'https://via.placeholder.com/520x320.png?text=Image+1',
-        'https://via.placeholder.com/520x320.png?text=Image+2',
-        'https://via.placeholder.com/520x320.png?text=Image+3',
-        'https://via.placeholder.com/520x320.png?text=Image+4'
-      ];
-
-  const progressStep = images.length ? 100 / images.length : 25;
-
-  return {
-    carousel,
-    track,
-    progress,
-    prevButton,
-    nextButton,
-    images,
-    progressStep,
-    index: 0,
-    isAnimating: false
-  };
-});
-
-function buildCarousel(carouselState) {
-  if (!carouselState.track) return;
-  carouselState.track.innerHTML = '';
-  carouselState.images.forEach((src, index) => {
-    const isVideo = /\.(mp4|webm|ogg)(\?.*)?$/i.test(src);
-    if (isVideo) {
-      const video = document.createElement('video');
-      video.className = 'carousel__slide';
-      video.preload = 'metadata';
-      video.playsInline = true;
-      video.controls = true;
-      const sourceEl = document.createElement('source');
-      sourceEl.src = src;
-      video.appendChild(sourceEl);
-      carouselState.track.appendChild(video);
-    } else {
-      const img = document.createElement('img');
-      img.className = 'carousel__slide';
-      img.src = src;
-      img.alt = `Project carousel image ${index + 1}`;
-      carouselState.track.appendChild(img);
-    }
-  });
-
-  if (carouselState.images.length > 0) {
-    const firstSrc = carouselState.images[0];
-    const isFirstVideo = /\.(mp4|webm|ogg)(\?.*)?$/i.test(firstSrc);
-    if (isFirstVideo) {
-      const videoClone = document.createElement('video');
-      videoClone.className = 'carousel__slide';
-      videoClone.preload = 'metadata';
-      videoClone.playsInline = true;
-      videoClone.controls = true;
-      const sourceClone = document.createElement('source');
-      sourceClone.src = firstSrc;
-      videoClone.appendChild(sourceClone);
-      carouselState.track.appendChild(videoClone);
-    } else {
-      const clone = document.createElement('img');
-      clone.className = 'carousel__slide';
-      clone.src = firstSrc;
-      clone.alt = `Project carousel image 1`;
-      carouselState.track.appendChild(clone);
-    }
-  }
-
-  if (carouselState.progress) {
-    carouselState.progress.style.width = `${carouselState.progressStep}%`;
-    carouselState.progress.style.transform = 'translateX(0%)';
-  }
+function isVideoSource(src) {
+  return /\.(mp4|webm|ogg)(\?.*)?$/i.test(src);
 }
 
-function updateCarousel(carouselState) {
-  if (!carouselState.track || !carouselState.progress) return;
-  carouselState.track.style.transform = `translateX(-${carouselState.index * 100}%)`;
-  const progressIndex = carouselState.index === carouselState.images.length ? carouselState.images.length : carouselState.index;
-  carouselState.progress.style.transform = `translateX(${progressIndex * 100}%)`;
-}
-
-function showPrevImage(carouselState) {
-  if (carouselState.isAnimating) return;
-  carouselState.index = (carouselState.index - 1 + carouselState.images.length) % carouselState.images.length;
-  updateCarousel(carouselState);
-}
-
-function showNextImage(carouselState) {
-  if (carouselState.isAnimating) return;
-
-  const lastIndex = carouselState.images.length - 1;
-
-  if (carouselState.index === lastIndex) {
-    carouselState.index = carouselState.images.length;
-    updateCarousel(carouselState);
-    carouselState.isAnimating = true;
-
-    const handleTransitionEnd = () => {
-      carouselState.track.style.transition = 'none';
-      carouselState.progress.style.transition = 'none';
-      carouselState.index = 0;
-      carouselState.track.style.transform = 'translateX(0%)';
-      carouselState.progress.style.transform = 'translateX(-100%)';
-      carouselState.track.getBoundingClientRect();
-
-      requestAnimationFrame(() => {
-        carouselState.progress.style.transition = '';
-        carouselState.progress.style.transform = 'translateX(0%)';
-
-        requestAnimationFrame(() => {
-          carouselState.track.style.transition = '';
-          carouselState.isAnimating = false;
-        });
-      });
-
-      carouselState.track.removeEventListener('transitionend', handleTransitionEnd);
-    };
-
-    carouselState.track.addEventListener('transitionend', handleTransitionEnd);
+function createSlide(item) {
+  const el = document.createElement(isVideoSource(item.src) ? 'video' : 'img');
+  el.className = 'carousel__slide';
+  if (el.tagName === 'VIDEO') {
+    el.src = item.src;
+    el.preload = 'metadata';
+    el.playsInline = true;
+    el.controls = true;
   } else {
-    carouselState.index += 1;
-    updateCarousel(carouselState);
+    el.src = item.src;
+    el.alt = item.alt || item.caption || 'Engineering project image';
+    el.loading = 'lazy';
+    // If a referenced file is missing, show a helpful message rather than a broken image.
+    el.addEventListener('error', () => {
+      const missing = document.createElement('div');
+      missing.className = 'carousel__missing';
+      missing.textContent = 'Image not found: ' + item.src;
+      el.replaceWith(missing);
+    });
   }
+  return el;
 }
 
-carousels.forEach((carouselState) => {
-  buildCarousel(carouselState);
-  updateCarousel(carouselState);
+function setupCarousel(carousel) {
+  const track = carousel.querySelector('.carousel__track');
+  const caption = carousel.querySelector('.carousel__caption');
+  const progress = carousel.querySelector('.carousel__progress-bar');
+  const previous = carousel.querySelector('.carousel__control--left');
+  const next = carousel.querySelector('.carousel__control--right');
+  const items = Array.from(carousel.querySelectorAll('.carousel__sources [data-src]'))
+    .map((node) => ({
+      src: node.dataset.src,
+      caption: node.dataset.caption || '',
+      alt: node.dataset.alt || ''
+    }))
+    .filter((item) => item.src);
 
-  const singleSlide = carouselState.images.length <= 1;
-  if (singleSlide) {
-    if (carouselState.prevButton) {
-      carouselState.prevButton.classList.add('hidden');
-      carouselState.prevButton.style.display = 'none';
-    }
-    if (carouselState.nextButton) {
-      carouselState.nextButton.classList.add('hidden');
-      carouselState.nextButton.style.display = 'none';
-    }
-    if (carouselState.progress) {
-      carouselState.progress.classList.add('hidden');
-      carouselState.progress.style.display = 'none';
-      carouselState.progress.parentElement?.classList.add('hidden');
-    }
+  if (!track) return;
+
+  if (items.length === 0) {
+    const empty = document.createElement('div');
+    empty.className = 'carousel__placeholder';
+    empty.innerHTML = '<span class="carousel__placeholder-icon" aria-hidden="true">▧</span><span>Project images coming soon</span>';
+    track.replaceWith(empty);
+    previous?.classList.add('hidden');
+    next?.classList.add('hidden');
+    progress?.parentElement?.classList.add('hidden');
+    if (caption) caption.textContent = 'Photos, CAD screenshots, or diagrams will appear here.';
+    return;
   }
 
-  if (!singleSlide) {
-    carouselState.prevButton?.addEventListener('click', () => showPrevImage(carouselState));
-    carouselState.nextButton?.addEventListener('click', () => showNextImage(carouselState));
+  let index = 0;
+  items.forEach((item) => track.appendChild(createSlide(item)));
+  // A duplicate first slide enables a seamless forward loop.
+  if (items.length > 1) track.appendChild(createSlide(items[0]));
+
+  const render = (animate = true) => {
+    track.style.transition = animate ? 'transform 550ms ease' : 'none';
+    track.style.transform = `translateX(-${index * 100}%)`;
+    if (caption) caption.textContent = items[index % items.length].caption || `Image ${index % items.length + 1} of ${items.length}`;
+    if (progress) {
+      progress.style.width = `${100 / items.length}%`;
+      progress.style.transform = `translateX(${(index % items.length) * 100}%)`;
+    }
+  };
+
+  if (items.length === 1) {
+    previous?.classList.add('hidden');
+    next?.classList.add('hidden');
+    progress?.parentElement?.classList.add('hidden');
+    render(false);
+    return;
   }
-});
+
+  let animating = false;
+  next?.addEventListener('click', () => {
+    if (animating) return;
+    animating = true;
+    index += 1;
+    render();
+  });
+  previous?.addEventListener('click', () => {
+    if (animating) return;
+    if (index === 0) {
+      index = items.length;
+      render(false);
+      // Force layout so the next transition animates from the duplicate slide.
+      track.getBoundingClientRect();
+    }
+    animating = true;
+    index -= 1;
+    render();
+  });
+  track.addEventListener('transitionend', (event) => {
+    if (event.target !== track || event.propertyName !== 'transform') return;
+    if (index === items.length) {
+      index = 0;
+      render(false);
+    }
+    animating = false;
+  });
+  render(false);
+}
+
+document.querySelectorAll('.project__carousel').forEach(setupCarousel);
 
 function updateNavIndicator(activeButton) {
   if (!navIndicator || !activeButton) return;
-
-  const offset = activeButton.offsetLeft;
   navIndicator.style.width = `${activeButton.offsetWidth}px`;
-  navIndicator.style.left = `${offset}px`;
+  navIndicator.style.left = `${activeButton.offsetLeft}px`;
 }
 
 function setPage(page) {
-  if (page === 'home') {
-    homePage.classList.remove('hidden');
-    interiorPages.classList.add('hidden');
-    siteNav.classList.add('hidden');
-  } else {
-    homePage.classList.add('hidden');
-    interiorPages.classList.remove('hidden');
-    siteNav.classList.remove('hidden');
-  }
-
+  const onHome = page === 'home';
+  homePage.classList.toggle('hidden', !onHome);
+  interiorPages.classList.toggle('hidden', onHome);
+  siteNav.classList.toggle('hidden', onHome);
   projectsPage.classList.toggle('hidden', page !== 'projects');
   resumePage.classList.toggle('hidden', page !== 'resume');
-
   navButtons.forEach((button) => {
     button.classList.toggle('nav-button--active', button.dataset.page === page);
+    button.setAttribute('aria-current', button.dataset.page === page ? 'page' : 'false');
   });
-
-  const activeButton = navButtons.find((button) => button.dataset.page === page);
-  updateNavIndicator(activeButton);
-
+  updateNavIndicator(navButtons.find((button) => button.dataset.page === page));
   window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
 }
 
-viewProjectsButton.addEventListener('click', () => {
-  setPage('projects');
+viewProjectsButton?.addEventListener('click', () => setPage('projects'));
+navButtons.forEach((button) => button.addEventListener('click', () => setPage(button.dataset.page)));
+window.addEventListener('resize', () => {
+  updateNavIndicator(document.querySelector('.nav-button--active'));
 });
-
-navButtons.forEach((button) => {
-  button.addEventListener('click', () => {
-    setPage(button.dataset.page);
-  });
-});
-
-window.addEventListener('load', () => {
-  const activeButton = navButtons.find((button) => button.classList.contains('nav-button--active'));
-  updateNavIndicator(activeButton);
-});
-
 setPage('home');

@@ -1,162 +1,408 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
   <meta charset="UTF-8" />
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
+
+  <meta name="description" content="Biomedical engineering project portfolio featuring mechanical design, assistive technology, electronics, and prototyping." />
+
+  <title>Engineering Portfolio | Maya Sanghavi</title>
+
   <link rel="stylesheet" href="styles.css" />
-  <script> (function(ss,ex){ window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments));}; (function(d,s){ fs=d.getElementsByTagName(s)[0]; function ce(src){ var cs=d.createElement(s); cs.src=src; cs.async=1; fs.parentNode.insertBefore(cs,fs); }; ce('https://sc.lfeeder.com/lftracker_v1_'+ss+(ex?'_'+ex:'')+'.js'); })(document,'script'); })('ywVkO4Xl3kp4Z6Bj'); </script>
+
 </head>
+
 <body>
+
   <div class="top-right-links" aria-label="Contact links">
-    <a class="icon-link" href="https://www.linkedin.com/in/maya-sanghavi/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-      <img src="assets/linkedin.svg" alt="LinkedIn icon" />
+
+    <a class="icon-link" href="https://www.linkedin.com/in/maya-sanghavi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+
+      <img src="assets/linkedin.svg" alt="" />
+
     </a>
+
     <a class="icon-link" href="mailto:mas1150@scarletmail.rutgers.edu" aria-label="Email">
-      <img src="assets/email.svg" alt="Email icon" />
+
+      <img src="assets/email.svg" alt="" />
+
     </a>
+
   </div>
 
+
+
   <header class="site-nav hidden" id="siteNav">
-    <nav class="nav-buttons">
+
+    <nav class="nav-buttons" aria-label="Main navigation">
+
       <div class="nav-indicator" aria-hidden="true"></div>
-      <button class="nav-button" data-page="home" id="navHome">Home</button>
-      <button class="nav-button nav-button--active" data-page="projects" id="navProjects">Projects</button>
-      <button class="nav-button" data-page="resume" id="navResume">Resume</button>
+
+      <button class="nav-button" type="button" data-page="home" id="navHome">Home</button>
+
+      <button class="nav-button nav-button--active" type="button" data-page="projects" id="navProjects">Projects</button>
+
+      <button class="nav-button" type="button" data-page="resume" id="navResume">Resume</button>
+
     </nav>
+
   </header>
 
+
+
   <main class="page page--home" id="homePage">
-      <section class="hero">
-        <div class="hero__content">
-          <div class="hero__intro">
-            <div class="hero__photo-wrap" aria-label="Portrait">
-              <img class="hero__photo" src="assets/homepic.jpeg" alt="Portrait" />
-            </div>
-            <div class="hero__hero-copy">
-              <div class="hero__copy-text">
-                <p class="hero__text"><span class="hero__lead">Hi! I'm Maya</span> I’m a Biomedical Engineering student at Rutgers University with interests in mechanical design, prototyping, assistive technology, and hands-on problem solving. Through projects with Accessible for All and my coursework, I’ve worked on CAD design, Arduino systems, CNC fabrication, 3D printing, and mechanical assemblies. I enjoy building practical solutions, testing ideas, and improving designs through iteration.</p>
-              </div>
-              <div class="hero__actions">
-                <button class="button button--primary" id="viewProjectsButton">View my projects →</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
 
-    <main class="page page--interior hidden" id="interiorPages">
-      <div class="projects-page hidden" id="projectsPage">
-        <section class="page-section project-category" id="projectsSection">
-      <div class="section-header">
-        <h2>Projects</h2>
+    <section class="hero">
+
+      <div class="hero__content">
+
+        <div class="hero__intro">
+
+          <div class="hero__photo-wrap">
+
+            <img class="hero__photo" src="assets/profphoto.jpg" alt="Maya's portfolio homepage photo" />
+
+          </div>
+
+          <div class="hero__hero-copy">
+
+            <div class="hero__copy-text">
+
+              <p class="hero__text"><span class="hero__lead">Hi! I'm Maya</span>I'm a Biomedical Engineering student at Rutgers University with a passion for hands-on design, problem-solving, and developing technology that improves people's lives. I'm particularly interested in mechanical design, medical devices, and assistive technology.
+
+Through my coursework and involvement in Accessible for All, I've gained experience turning ideas into functional designs through CAD modeling, prototyping, fabrication, and experimental testing. I enjoy working through complex engineering challenges, collaborating with others, and continuously refining designs to create practical, meaningful solutions.
+
+This portfolio showcases my engineering experiences, technical skills, and growth as an aspiring biomedical engineer.</p>
+
+            </div>
+
+            <div class="hero__actions">
+
+              <button class="button button--primary" type="button" id="viewProjectsButton">View my projects →</button>
+
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
-      <article class="project project--left">
-        <div class="project__text">
-          <h3>Mechanical Claw Machine</h3>
-          <p class="project__date">April 2026 </p>
-          <p>Designed a functional claw machine mechanism in SolidWorks, integrating gear systems, linear motion, and motor-driven components. The system simulates real-world motion including horizontal translation, vertical extension, and claw actuation. I gained skills in SolidWorks assemblies & motion study, gear systems/rack and pinion, mechanical constraints, mates, and debugging interference.</p>          
-          <br>
-          <p>Slide 1: Fully assembly</p>
-          <p>Slide 2: Full gantry</p>
-          <p>Slide 3: Rack and pinion</p>
-          <p>Slide 4: Claw</p>
-          <p>Slide 5: Claw housing and tubing</p>
-        </div>
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/Claw_machineFull.png"></span>
-            <span data-src="assets/Full_Gantry1.png"></span>
-            <span data-src="assets/gantrySide.png"></span>
-            <span data-src="assets/claw1.png"></span>
-            <span data-src="assets/clawarm2.png"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-      </article>
-      <article class="project project--right">
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashaluckycharms.jpeg"></span>
-            <span data-src="assets/sashaarch.jpeg"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-        <div class="project__text">
-          <h3>Sensory High Chair</h3>
-          <p class="project__date">September 2025 - March 2026</p>
-          <p>As part of Accessible for All (A4A), I co-led a team of 20–30 students in designing and fabricating a sensory-adaptive high chair. I helped coordinate subteams responsible for the chair structure, egging system, and removable sensory tray. I also prepared CAD files for CNC fabrication, created CAM toolpaths, and helped transition the project to manual fabrication when CNC access became unavailable. The design went through multiple iterations to improve fit, stability, safety, and accessibility, including a redesigned seat, tray, footrest system, and 3D-printed components.</p>
-        </div>
-      </article>
-      <article class="project project--left">
-        <div class="project__text">
-          <h3>Montessori Sound Board</h3>
-          <p class="project__date">March 2026</p>
-          <p>Reverse-engineered and repaired an unfinished Arduino-based interactive sound board by analyzing its existing code, wiring, and circuit architecture. I traced circuit connections, identified incorrect breadboard wiring and Arduino pin assignments, rewired the system, and tested each button to ensure it produced the correct audio output. The project involved both hardware debugging and software troubleshooting to restore reliable functionality.</p>
-        </div>
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashacurb.png"></span>
-            <span data-src="assets/sashacovid.jpeg"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-      </article>
 
-      <article class="project project--right">
-        <div class="project__image-wrap project__carousel">
-          <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
-          <div class="carousel__viewport">
-            <div class="carousel__track"></div>
-          </div>
-          <div class="carousel__sources" hidden>
-            <span data-src="assets/sashahawaii.jpg"></span>
-          </div>
-          <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
-          <div class="carousel__progress">
-            <span class="carousel__progress-bar" aria-hidden="true"></span>
-          </div>
-        </div>
-        <div class="project__text">
-          <h3>Ride-On Vehicle</h3>
-          <p class="project__date">January 2024 - June 2025</p>
-          <p>Worked with an eight-person Accessible for All team to modify an electric ride-on vehicle for improved accessibility and support. The team added custom PVC side supports, adjustable cushioned head supports, and a five-point harness to improve positioning, stability, comfort, and safety for the rider.</p>
-        </div>
-      </article>
     </section>
 
-      </div>
-
-      <section class="page-section hidden" id="resumePage">
-        <div class="resume-image-wrap">
-          <img src="assets/mayaresume.png" alt="Resume screenshot" />
-          <a class="button button--primary resume-download" href="assets/mayaresume.pdf" download="Maya_Sanghavi_Resume.pdf">Download resume</a>
-        </div>
-      </section>
   </main>
 
+
+
+  <main class="page page--interior hidden" id="interiorPages">
+
+    <div class="projects-page hidden" id="projectsPage">
+
+      <section class="page-section project-category" id="projectsSection">
+
+        <div class="section-header">
+
+          <h1>Projects</h1>
+
+          <p>Selected design, fabrication, and troubleshooting work. Each project highlights my specific contributions and engineering decisions.</p>
+
+        </div>
+
+
+
+        <article class="project project--left">
+
+          <div class="project__text">
+
+            <h2>Mechanical Claw Machine</h2>
+
+            <p class="project__date">April 2026 · SolidWorks CAD · Four-person team</p>
+
+            <p class="project__tags">Mechanical Design · Gear Systems · Motion Studies</p>
+
+            <h3>Overview</h3>
+
+            <p>Designed key components of a claw-machine gantry subsystem in SolidWorks, integrating a rack-and-pinion mechanism, guide rods, housings, and a telescoping tube to support multi-axis motion.</p>
+
+            <h3>My Contributions</h3>
+
+            <ul>
+
+              <li>Designed gantry components and integrated the gear-driven translation and telescoping mechanisms.</li>
+
+              <li>Calculated gear geometry and prepared dimensioned sketches to coordinate critical interfaces across the team.</li>
+
+              <li>Used assembly mates and motion studies to evaluate movement and troubleshoot interference.</li>
+
+            </ul>
+
+            <h3>Engineering Challenge</h3>
+
+            <p>Gear interference and redundant mates disrupted simulated motion. I adjusted component clearances, revised mating constraints, and refined motion-study settings to improve assembly behavior.</p>
+
+          </div>
+
+          <div class="project__image-wrap project__carousel" aria-label="Mechanical claw machine project gallery">
+
+            <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+
+            <div class="carousel__viewport"><div class="carousel__track"></div></div>
+
+            <div class="carousel__sources" hidden>
+
+              <span data-src="assets/Claw_machineFull.png" data-caption="Complete claw-machine CAD assembly" data-alt="Complete SolidWorks claw-machine assembly"></span>
+
+              <span data-src="assets/Full_Gantry1.png" data-caption="Gantry subsystem assembly" data-alt="SolidWorks gantry subsystem"></span>
+
+              <span data-src="assets/gantrySide.png" data-caption="Gantry and rack-and-pinion side view" data-alt="Side view of gantry mechanism"></span>
+
+              <span data-src="assets/claw1.png" data-caption="Claw mechanism" data-alt="SolidWorks claw mechanism"></span>
+
+              <span data-src="assets/clawarm2.png" data-caption="Claw housing and telescoping components" data-alt="Claw housing and telescoping tube components"></span>
+
+            </div>
+
+            <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+
+            <p class="carousel__caption" aria-live="polite"></p>
+
+            <div class="carousel__progress"><span class="carousel__progress-bar" aria-hidden="true"></span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="project project--right">
+
+          <div class="project__image-wrap project__carousel" aria-label="Sensory high chair project gallery">
+
+            <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+
+            <div class="carousel__viewport"><div class="carousel__track"></div></div>
+
+            <div class="carousel__sources" hidden>
+
+  <span
+
+    data-src="assets/highchairside.jpeg"
+
+    data-alt="Completed sensory-adaptive high chair"
+
+    data-caption="Completed sensory-adaptive high chair featuring custom seating, removable sensory tray, and structural supports.">
+
+  </span>
+
+
+
+  <span
+
+    data-src="assets/highchairtop.jpeg"
+
+    data-alt="Sensory tray viewed from above"
+
+    data-caption="Sensory tray with tactile surfaces, interactive elements, and a removable attachment design.">
+
+  </span>
+
+
+
+  <span
+
+    data-src="assets/highchair3.jpeg"
+
+    data-alt="High-chair frame during fabrication"
+
+    data-caption="Fabricated chair frame with custom plywood supports and triangular cutouts.">
+
+  </span>
+
+
+
+  <span data-src="assets/highchair2.jpeg" data-alt="Measured plywood seating components" data-caption="Measuring and marking plywood seating components during manual fabrication.">
+
+  </span>
+
+
+
+  <span
+
+    data-src="assets/highchair1.jpeg"
+
+    data-alt="Manual fabrication of plywood components"
+
+    data-caption="Cutting and refining custom plywood components after transitioning from CNC to manual fabrication.">
+
+  </span>
+
+</div>
+
+            <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+
+            <p class="carousel__caption" aria-live="polite"></p>
+
+            <div class="carousel__progress"><span class="carousel__progress-bar" aria-hidden="true"></span></div>
+
+          </div>
+
+          <div class="project__text">
+
+            <h2>Sensory High Chair</h2>
+
+            <p class="project__date">September 2025 – March 2026 · Accessible for All</p>
+
+            <p class="project__tags">SolidWorks · CNC/CAM · Fabrication · Team Leadership</p>
+
+            <h3>Overview</h3>
+
+            <p>Co-led approximately 20–30 students in designing and fabricating a sensory-adaptive high chair with custom seating, a removable sensory tray, and stability-focused modifications.</p>
+
+            <h3>My Contributions</h3>
+
+            <ul>
+
+              <li>Coordinated teams responsible for the chair structure, seating system, and sensory tray.</li>
+
+              <li>Prepared DXF files and CAM toolpaths, then shifted to full-scale templates and manual fabrication when CNC access became unavailable.</li>
+
+              <li>Revised seat geometry, tested magnetic tray attachments, and designed a 3D-printed stop to limit footrest rotation.</li>
+
+            </ul>
+
+            <h3>Engineering Challenge</h3>
+
+            <p>The removable sensory tray needed to resist unintended detachment while remaining accessible to caregivers. I compared 18-lb and 60-lb pull-force magnets and revised the attachment method after adhesive failure, using two-part epoxy.</p>
+
+          </div>
+
+        </article>
+
+
+
+        <!-- MONTESSORI SOUND BOARD -->
+        <article class="project project--left">
+          <div class="project__text">
+            <h2>Montessori Sound Board</h2>
+            <p class="project__date">March 2026 · Arduino Debugging &amp; Repair</p>
+            <p class="project__tags">Arduino · DFPlayer Mini · Circuit Troubleshooting</p>
+            <h3>Overview</h3>
+            <p>Reverse-engineered and repaired an unfinished Arduino-based sound board that plays emotion-specific audio when corresponding buttons are pressed.</p>
+            <h3>My Contributions</h3>
+            <ul>
+              <li>Analyzed existing Arduino code and circuit connections to understand intended button and audio behavior.</li>
+              <li>Mapped DFPlayer pins, traced breadboard wiring, and corrected faulty connections.</li>
+              <li>Cross-referenced pin assignments with physical wiring and tested each button to verify the correct audio output.</li>
+            </ul>
+            <h3>Engineering Challenge</h3>
+            <p>After restoring basic functionality, some buttons still played the wrong audio. I traced mismatches between code assignments and physical connections, rewired the affected buttons, and validated playback individually.</p>
+          </div>
+          <div class="project__image-wrap project__carousel" aria-label="Montessori sound board project gallery">
+            <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+            <div class="carousel__viewport"><div class="carousel__track"></div></div>
+            <div class="carousel__sources" hidden>
+              <span data-src="assets/soundb.PNG" data-caption="Completed Montessori sound board with emotion-themed audio buttons" data-alt="Finished Montessori sound board"></span>
+              <span data-src="assets/circuit.jpeg" data-caption="Internal circuit and breadboard wiring" data-alt="Sound board wiring and electronics"></span>
+              <span data-src="assets/arduino.jpeg" data-caption="Arduino connections examined during troubleshooting" data-alt="Arduino microcontroller and wiring"></span>
+              <span data-src="assets/dfplayer.jpeg" data-caption="DFPlayer Mini module used for audio playback" data-alt="DFPlayer Mini audio module"></span>
+            </div>
+            <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+            <p class="carousel__caption" aria-live="polite"></p>
+            <div class="carousel__progress"><span class="carousel__progress-bar" aria-hidden="true"></span></div>
+          </div>
+        </article>
+
+        <!-- RIDE-ON VEHICLE -->
+        <article class="project project--right">
+          <div class="project__image-wrap project__carousel" aria-label="Ride-on vehicle project gallery">
+            <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+            <div class="carousel__viewport"><div class="carousel__track"></div></div>
+            <div class="carousel__sources" hidden>
+              <span data-src="assets/braylon2.jpeg" data-caption="Completed adaptive ride-on vehicle featuring custom positioning supports, headrest, and harness." data-alt="Completed blue ride-on vehicle with customized seating and supports"></span>
+              <span data-src="assets/braylon1.jpeg" data-caption="Ride-on vehicle during a supervised presentation and seating demonstration." data-alt="Adaptive ride-on vehicle at a presentation with a child seated and adults assisting"></span>
+        
+            </div>
+            <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+            <p class="carousel__caption" aria-live="polite"></p>
+            <div class="carousel__progress"><span class="carousel__progress-bar" aria-hidden="true"></span></div>
+          </div>
+          <div class="project__text">
+            <h2>Ride-On Vehicle</h2>
+            <p class="project__date">January 2024 – June 2025 · Accessible for All</p>
+            <p class="project__tags">Adaptive Design · Prototyping · Team Leadership</p>
+            <h3>Overview</h3>
+            <p>Led an eight-student team in adapting an electric ride-on vehicle to improve positioning, comfort, and accessibility for a child with mobility needs.</p>
+            <h3>My Contributions</h3>
+            <ul>
+              <li>Designed and fabricated custom PVC side supports to improve rider positioning.</li>
+              <li>Integrated adjustable cushioned head supports, foam padding, and a five-point harness.</li>
+              <li>Coordinated fabrication and adjusted support configurations around the child's needs.</li>
+            </ul>
+            <h3>Engineering Challenge</h3>
+            <p>Balanced secure positioning, adjustability, and comfort through custom-fabricated supports and iterative modifications.</p>
+          </div>
+        </article>
+
+        <!-- 3D PRINTING OPTIMIZATION -->
+        <article class="project project--left">
+          <div class="project__text">
+            <h2>3D Printing Optimization</h2>
+            <p class="project__date">January 2024 – June 2025 · Accessible for All</p>
+            <p class="project__tags">Additive Manufacturing · MATLAB · Statistical Analysis · CAD</p>
+            <h3>Overview</h3>
+            <p>Investigated how 3D-printing parameters affect part durability and dimensional consistency, combining experimental testing with MATLAB-based statistical analysis to explore component fit and inform prosthetic design decisions.</p>
+            <h3>My Contributions</h3>
+            <ul>
+              <li>Conducted more than 10 experiments examining printing parameters such as speed and infill density.</li>
+              <li>Developed MATLAB code to calculate mean dimensions, sample variance, and estimated interference probabilities for mating components.</li>
+              <li>Analyzed dimensional clearances and explored potential adjustments to component dimensions.</li>
+              <li>Applied experimental findings to the CAD design of a prosthetic proximal interphalangeal (PIP) finger joint.</li>
+            </ul>
+            <h3>Engineering Challenge</h3>
+            <p>Investigated the trade-offs between print durability, dimensional accuracy, and reliable component fit. Used statistical modeling to evaluate dimensional variation and identify potential adjustments to mating components.</p>
+          </div>
+          <div class="project__image-wrap project__carousel" aria-label="3D printing optimization project gallery">
+            <button class="carousel__control carousel__control--left" type="button" aria-label="Previous image">‹</button>
+            <div class="carousel__viewport"><div class="carousel__track"></div></div>
+            <div class="carousel__sources" hidden>
+              <span data-src="assets/matlab_analysis1.png" data-caption="MATLAB analysis of dimensional measurements, variance, and mating-component clearances." data-alt="MATLAB code calculating means, variances, and clearances"></span>
+              <span data-src="assets/matlab_analysis2.png" data-caption="Statistical estimation of interference probability and exploration of dimensional adjustments." data-alt="MATLAB code estimating interference probabilities and dimensional adjustments"></span>
+            </div>
+            <button class="carousel__control carousel__control--right" type="button" aria-label="Next image">›</button>
+            <p class="carousel__caption" aria-live="polite"></p>
+            <div class="carousel__progress"><span class="carousel__progress-bar" aria-hidden="true"></span></div>
+          </div>
+        </article>
+
+      </section>
+
+    </div>
+
+
+
+    <section class="page-section hidden" id="resumePage">
+
+      <div class="resume-image-wrap">
+
+        <img src="assets/mayaresume.png" alt="Preview of Maya's engineering resume" />
+
+        <a class="button button--primary resume-download" href="assets/mayaresume.pdf" download="Maya_Sanghavi_Resume.pdf">Download resume</a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
   <script src="script.js"></script>
+  <script src="gallery-viewer.js"></script>
+
 </body>
+
 </html>
