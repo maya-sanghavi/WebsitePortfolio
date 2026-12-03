@@ -139,6 +139,7 @@ function setPage(page) {
 }
 
 viewProjectsButton?.addEventListener('click', () => setPage('projects'));
+document.getElementById('viewResumeButton')?.addEventListener('click', () => setPage('resume'));
 navButtons.forEach((button) => button.addEventListener('click', () => setPage(button.dataset.page)));
 window.addEventListener('resize', () => {
   updateNavIndicator(document.querySelector('.nav-button--active'));

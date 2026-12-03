@@ -122,3 +122,29 @@ html { scroll-padding-top: 120px; }
   .site-nav::after { height: 20px; }
   html { scroll-padding-top: 100px; }
 }
+
+/* Final portfolio refinements */
+.hero__copy-text { min-height: 0; }
+.hero__text p { margin: 0 0 14px; }
+.hero__text p:last-child { margin-bottom: 0; }
+.hero__text .hero__subtitle { font-size: .9rem; font-weight: 600; color: #555; margin-bottom: 20px; }
+.hero__actions { gap: 12px; flex-wrap: wrap; }
+.button--secondary { border-color: #777; background: transparent; }
+.button--secondary:hover { background: #e7e3df; }
+.gallery-expand { border: 0; background: transparent; color: #555; font-size: .78rem; padding: 7px 10px 0; text-decoration: underline; text-underline-offset: 3px; }
+.gallery-expand:hover { color: #111; }
+:focus-visible { outline: 2px solid #555; outline-offset: 4px; }
+@media (max-width: 860px) {
+  .hero__hero-copy { min-width: 0; }
+  .hero__photo-wrap { max-height: none; }
+  .hero__photo { height: auto; }
+  .hero__actions { justify-content: flex-start; }
+  .hero { padding-top: 40px; }
+}
+@media (max-width: 520px) {
+  .hero__actions { flex-direction: column; }
+  .site-nav { padding-top: 46px; }
+  .top-right-links .icon-link { width: 34px; height: 34px; }
+  .resume-image-wrap { padding-top: 12px; }
+  html { scroll-padding-top: 135px; }
+}
