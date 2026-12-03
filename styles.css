@@ -148,3 +148,17 @@ html { scroll-padding-top: 120px; }
   .resume-image-wrap { padding-top: 12px; }
   html { scroll-padding-top: 135px; }
 }
+/* Restore homepage photo proportions */
+.hero__photo-wrap {
+    align-self: center;
+    height: auto;
+}
+
+.hero__photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center;
+}
